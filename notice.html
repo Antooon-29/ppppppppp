@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>class</title>
+    <link rel="stylesheet" href="notice.css" > 
+</head>
+<body>
+        <div class="container"><!-- side bar-->
+        <div class="sidebar">
+            <h2>Dashboard</h2>
+            <ul>
+                <li><a href="siko.html">Dashboard</a></li>
+                <li><a href="class.html">classs</a></li>
+                <li><a href="student.html">Student</a></li>
+                <li ><a href="notice.html">Notice</a></li>
+                <li ><a id="Public">Public Notice</a> </li>
+                <li ><a id="Report">Report</a></li>
+                 <li><a id="Search">Search</a></li>
+            </ul>
+        </div>
+        
+                <div id="dashboard-section">
+                    <div class="cards">  
+                        <div class="card blue">
+                            <h3>Total Classes</h3>
+                            <p><span id="total-class">0</span></p>
+                            <small>View Classes</small>          
+                        </div>
+        
+
+        
+                  <!-- class section -->
+                     <section id="class-section" class="section hidden">
+                        <h3>Manage Classes</h3><br>
+                        <form id="class- form">
+                            <p><input type="text" id="class-search" placeholder="Search Classes....."></p> 
+                            <p><input type="text" id="class-name" placeholder="Class Name" required><br></p>
+                            <input type="hidden" id="class-index">
+                            <button type="submit">Add Class</button>
+                        </form>
+                     </section>
+
+    
+</body>
+</html>
